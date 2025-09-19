@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+  <center>
+    <h1>Lecture 3: Nested Lists & Tables</h1>
+  </center>
+  <hr>
+  <center>
+    <h2>🧭 Navigate Other Notes 👇</h2>
+    <nav>
+      <a href="index.html">🏠 Home</a> |
+        <a href="web-dev.html">🌍 Web Development Intro</a> |
+        <a href="list-tags.html">📋 Lists</a> |
+        <a href="file-path.html">File Path System</a> |
+        <a href="htmlMedia.html">🎥 Media & Forms</a>
+    </nav>
+  </center>
+  <hr>
+
+  <h2>📺 Reference Lecture</h2>
+    <center>
+        <iframe 
+        width="560" 
+    height="315" 
+        src="https://www.youtube.com/embed/AJ4E1zf5tQs?start=1&list=PLQEaRBV9gAFvuqteq8ue-jANYIBD2H9BF&index=2" 
+        title="YouTube video player" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen>
+      </iframe>
+
+    </center>
+
+  <hr>
+
+  <center>
+    <h2>About Nested Lists and HTML Tables</h2>
+    <br><br>
+    <table border="1" cellpadding="10" cellspacing="0" width="95%">
+      <tr bgcolor="#f2f2f2" align="center">
+        <th width="15%">Topic</th>
+        <th width="35%">Description</th>
+        <th width="25%">Example Output</th>
+        <th width="25%">Code</th>
+      </tr>
+
+      <!-- Nested List Section -->
+      <tr>
+        <td align="center"><strong>🔗 Nested List</strong></td>
+        <td>
+          A nested list is a list inside another list.<br>
+          You can nest <code>&lt;ul&gt;</code> or <code>&lt;ol&gt;</code> 
+          elements to create hierarchical structures.
+        </td>
+        <td>
+          <ul>
+            <li>Frontend
+              <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+            </li>
+            <li>Backend
+              <ul>
+                <li>Node.js</li>
+                <li>Express.js</li>
+              </ul>
+            </li>
+          </ul>
+        </td>
+        <td>
+<pre><code>&lt;ul&gt;
+  &lt;li&gt;Frontend
+    &lt;ul&gt;
+      &lt;li&gt;HTML&lt;/li&gt;
+      &lt;li&gt;CSS&lt;/li&gt;
+      &lt;li&gt;JS&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;Backend
+    &lt;ul&gt;
+      &lt;li&gt;Node&lt;/li&gt;
+      &lt;li&gt;Express&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+&lt;/ul&gt;
+</code></pre>
+        </td>
+      </tr>
+
+      <!-- Table Section -->
+      <tr>
+        <td align="center"><strong>📊 HTML Table</strong></td>
+        <td>
+          Tables display data in rows and columns.<br>
+          Use <code>&lt;table&gt;</code>, <code>&lt;tr&gt;</code>, 
+          <code>&lt;th&gt;</code>, <code>&lt;td&gt;</code>.
+        </td>
+        <td>
+          <table border="1" cellpadding="5" cellspacing="0" width="90%" align="center">
+            <tr bgcolor="#f2f2f2">
+              <th>Technology</th>
+              <th>Type</th>
+              <th>Used For</th>
+            </tr>
+            <tr>
+              <td>HTML</td>
+              <td>Markup</td>
+              <td>Structure</td>
+            </tr>
+            <tr>
+              <td>CSS</td>
+              <td>Style</td>
+              <td>Design</td>
+            </tr>
+            <tr>
+              <td>JavaScript</td>
+              <td>Script</td>
+              <td>Interactivity</td>
+            </tr>
+          </table>
+        </td>
+        <td>
+<pre><code>&lt;table&gt;
+  &lt;tr&gt;
+    &lt;th&gt;Tech&lt;/th&gt;
+    &lt;th&gt;Type&lt;/th&gt;
+    &lt;th&gt;Use&lt;/th&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;HTML&lt;/td&gt;
+    &lt;td&gt;Markup&lt;/td&gt;
+    &lt;td&gt;Structure&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+</code></pre>
+        </td>
+      </tr>
+    </table>
+  </center>
+
+  <hr>
+
+  <center>
+    <h1>📊 Course Breakdown Table with Nested Lists</h1>
+    <table border="1" cellpadding="10" cellspacing="0" width="90%">
+      <tr bgcolor="#f2f2f2" align="center">
+        <th>Module</th>
+        <th>Topics</th>
+        <th>Steps to Practice</th>
+      </tr>
+      <tr>
+        <td align="center">Frontend</td>
+        <td>
+          <ul>
+            <li>HTML
+              <ul>
+                <li>Tags</li>
+                <li>Attributes</li>
+                <li>Forms</li>
+              </ul>
+            </li>
+            <li>CSS
+              <ul>
+                <li>Selectors</li>
+                <li>Box Model</li>
+                <li>Flexbox/Grid</li>
+              </ul>
+            </li>
+          </ul>
+        </td>
+        <td>
+          <ol>
+            <li>Install VS Code</li>
+            <li>Create HTML file</li>
+            <li>Link CSS file</li>
+            <li>Build layout using Flexbox</li>
+          </ol>
+        </td>
+      </tr>
+      <tr>
+        <td align="center">Backend</td>
+        <td>
+          <ul>
+            <li>Node.js
+              <ul>
+                <li>Modules</li>
+                <li>File System</li>
+              </ul>
+            </li>
+            <li>Express.js
+              <ul>
+                <li>Routing</li>
+                <li>Middleware</li>
+              </ul>
+            </li>
+          </ul>
+        </td>
+        <td>
+          <ol>
+            <li>Initialize project with <code>npm init</code></li>
+            <li>Install Express</li>
+            <li>Create server file</li>
+            <li>Test endpoints with Postman</li>
+          </ol>
+        </td>
+      </tr>
+    </table>
+  </center>
+
+  <hr>
+
+  <h2>📘 Use of <code>rowspan</code> and <code>colspan</code></h2>
+  <p>
+    <ul>
+      <li><code>rowspan</code>: merge cells vertically.</li>
+      <li><code>colspan</code>: merge cells horizontally.</li>
+    </ul>
+  </p>
+
+  <h2>📘 Comparison of Lists and Tables in HTML</h2>
+  <p>
+    This table compares <b>Ordered Lists</b>, <b>Unordered Lists</b>, and <b>Tables</b>.
+  </p>
+  <center>
+    <table border="1" cellpadding="10" cellspacing="0" width="95%">
+      <tr bgcolor="#f2f2f2" align="center">
+        <th>Element</th>
+        <th>Subtopic / Property</th>
+        <th>Description</th>
+        <th>Example</th>
+      </tr>
+
+      <!-- Ordered List -->
+      <tr>
+        <td rowspan="2" align="center">📑 Ordered List (<code>&lt;ol&gt;</code>)</td>
+        <td>Definition</td>
+        <td>Displays items in sequence with numbers/letters.</td>
+        <td>
+          <ol>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+          </ol>
+        </td>
+      </tr>
+      <tr>
+        <td>Attributes</td>
+        <td>
+          <ul>
+            <li><code>type</code> → "1", "A", "a", "I", "i"</li>
+            <li><code>start</code> → starting number</li>
+            <li><code>reversed</code> → reverse numbering</li>
+          </ul>
+        </td>
+        <td><code>&lt;ol type="A" start="3"&gt;</code></td>
+      </tr>
+
+      <!-- Unordered List -->
+      <tr>
+        <td rowspan="2" align="center">🔘 Unordered List (<code>&lt;ul&gt;</code>)</td>
+        <td>Definition</td>
+        <td>Displays items with bullet points.</td>
+        <td>
+          <ul>
+            <li>Frontend</li>
+            <li>Backend</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td>Attributes</td>
+        <td><code>type</code> → "disc", "circle", "square"</td>
+        <td><code>&lt;ul type="square"&gt;</code></td>
+      </tr>
+
+      <!-- Table -->
+      <tr>
+        <td rowspan="4" align="center">📊 Table (<code>&lt;table&gt;</code>)</td>
+        <td>Definition</td>
+        <td>Displays data in rows & columns.</td>
+        <td>
+          <table border="1" cellpadding="5" cellspacing="0">
+            <tr><th>Tech</th><th>Use</th></tr>
+            <tr><td>HTML</td><td>Structure</td></tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td><code>rowspan</code></td>
+        <td>Merges cells vertically.</td>
+        <td><code>&lt;td rowspan="2"&gt;</code></td>
+      </tr>
+      <tr>
+        <td><code>colspan</code></td>
+        <td>Merges cells horizontally.</td>
+        <td><code>&lt;td colspan="3"&gt;</code></td>
+      </tr>
+      <tr>
+        <td>Other Properties</td>
+        <td>
+          <ul>
+            <li><code>border</code>, <code>border-collapse</code></li>
+            <li><code>cellpadding</code>, <code>cellspacing</code></li>
+            <li>CSS: <code>padding</code>, <code>text-align</code>, <code>bgcolor</code></li>
+          </ul>
+        </td>
+        <td><code>table { border-collapse: collapse; }</code></td>
+      </tr>
+    </table>
+  </center>
+
+  <hr>
+  <footer align="center">
+    <p><em>Part of the DEFENSE course | Coder Army Hackathon</em></p>
+  </footer>
+
+</body>
+
+</html>

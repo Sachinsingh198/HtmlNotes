@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lecture 4: File Path System in HTML</title>
+</head>
+<body>
+
+  <!-- Title -->
+  <center>
+    <h1>Lecture 4: File Path System in HTML</h1>
+  </center>
+  <hr>
+
+  <!-- Navigation -->
+  <center>
+    <h2>🧭 Navigate Other Notes 👇</h2>
+    <nav>
+      <b>
+        <a href="index.html">🏠 Home</a> |
+        <a href="web-dev.html">🌍 Web Development Intro</a> |
+        <a href="list-tags.html">📋 Lists</a> |
+        <a href="nested-list.html">📊 Nested Lists & Tables</a> |
+        <a href="htmlMedia.html">🎥 Media & Forms</a>
+      </b>
+    </nav>
+  </center>
+  <hr>
+
+  <!-- Reference Video -->
+  <h2>📺 Reference Lecture</h2>
+  <center>
+    <iframe 
+    width="560" 
+    height="315" 
+    src="https://www.youtube.com/embed/k78lNSAB8VY?list=PLQEaRBV9gAFvuqteq8ue-jANYIBD2H9BF&index=3" 
+    title="YouTube video player" 
+    frameborder="0" 
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+    allowfullscreen>
+  </iframe>
+  </center>
+  <hr>
+
+  <!-- File Path Notes -->
+  <center>
+    <h2>📂 Understanding File Path System in HTML</h2>
+  </center>
+  <p>
+    File paths in HTML tell the browser where to look for files like images, CSS, or JavaScript.  
+    Paths can be <b>absolute</b> or <b>relative</b>.  
+  </p>
+
+  <table border="1" cellpadding="8" cellspacing="0">
+    <tr bgcolor="#f2f2f2">
+      <th>Type</th>
+      <th>Description</th>
+      <th>Example</th>
+    </tr>
+    <tr>
+      <td><b>🌐 Absolute Path</b></td>
+      <td>Specifies the full URL of a file (used when hosted online).</td>
+      <td><code>&lt;img src="https://example.com/images/pic.jpg"&gt;</code></td>
+    </tr>
+    <tr>
+      <td><b>📁 Relative Path</b></td>
+      <td>Specifies path relative to the current HTML file.</td>
+      <td><code>&lt;img src="images/pic.jpg"&gt;</code></td>
+    </tr>
+    <tr>
+      <td><b>📄 Same Folder</b></td>
+      <td>File located in the same folder as HTML file.</td>
+      <td><code>&lt;img src="pic.jpg"&gt;</code></td>
+    </tr>
+    <tr>
+      <td><b>⬆️ Parent Folder</b></td>
+      <td>Use <code>..</code> to move one folder up.</td>
+      <td><code>&lt;img src="../pic.jpg"&gt;</code></td>
+    </tr>
+    <tr>
+      <td><b>📂 Nested Folder</b></td>
+      <td>Points to a sub-folder inside the current folder.</td>
+      <td><code>&lt;img src="folder1/folder2/pic.jpg"&gt;</code></td>
+    </tr>
+  </table>
+  <hr>
+
+  <!-- Key Points -->
+  <h2>📘 Key Points About File Paths</h2>
+  <ul>
+    <li>Always check folder structure before using paths.</li>
+    <li>Use <code>../</code> to move up one directory.</li>
+    <li>Relative paths are preferred for portability.</li>
+    <li>Absolute paths are used for external resources (CDNs, hosted images).</li>
+  </ul>
+  <hr>
+
+  <!-- Multi Page Section -->
+  <center>
+    <h2>🌐 Multi-Page Website & HTML Structure</h2>
+  </center>
+
+  <h3>📄 Multi-Page Website</h3>
+  <p>
+    A multi-page website is created by linking multiple HTML files using 
+    the <code>&lt;a&gt;</code> (anchor) tag.  
+    Each page is saved separately (like <code>index.html</code>, <code>about.html</code>, <code>contact.html</code>).  
+  </p>
+
+  <table border="1" cellpadding="8" cellspacing="0">
+    <tr bgcolor="#f2f2f2">
+      <th>Concept</th>
+      <th>Description</th>
+      <th>Example</th>
+    </tr>
+    <tr>
+      <td><b>Navigation</b></td>
+      <td>Use anchor tags to link pages.</td>
+      <td><code>&lt;a href="about.html"&gt;About Us&lt;/a&gt;</code></td>
+    </tr>
+    <tr>
+      <td><b>Folder Structure</b></td>
+      <td>Organize files into folders (e.g. <code>/pages</code>, <code>/images</code>).</td>
+      <td><code>pages/about.html</code></td>
+    </tr>
+  </table>
+  <hr>
+
+  <!-- Div -->
+  <h3>📦 Generic Box (<code>&lt;div&gt;</code>)</h3>
+  <p>
+    The <code>&lt;div&gt;</code> tag is a container to group elements together.  
+    It’s very useful for layout and applying CSS.
+  </p>
+<pre><code>&lt;div&gt;
+  &lt;h2&gt;Welcome&lt;/h2&gt;
+  &lt;p&gt;This is inside a div.&lt;/p&gt;
+&lt;/div&gt;
+</code></pre>
+  <hr>
+
+  <!-- Class & ID -->
+  <h3>🏷️ Class and ID</h3>
+  <ul>
+    <li><b>Class</b> → used for multiple elements.</li>
+    <li><b>ID</b> → unique identifier for one element.</li>
+  </ul>
+<pre><code>&lt;div class="note"&gt;This is a class example&lt;/div&gt;
+&lt;div id="unique-box"&gt;This is an ID example&lt;/div&gt;
+</code></pre>
+  <hr>
+
+  <!-- Span -->
+  <h3>🔤 Span Tag</h3>
+  <p>
+    The <code>&lt;span&gt;</code> tag is inline and used to style part of text without breaking flow.  
+  </p>
+<pre><code>&lt;p&gt;This is &lt;span style="color:red;"&gt;important&lt;/span&gt; text.&lt;/p&gt;
+</code></pre>
+  <hr>
+
+  <!-- Semantic Tags -->
+  <h3>📑 Semantic Tags</h3>
+  <p>
+    Semantic tags give meaning to the structure of a webpage:
+  </p>
+
+  <table border="1" cellpadding="8" cellspacing="0">
+    <tr bgcolor="#f2f2f2">
+      <th>Tag</th>
+      <th>Purpose</th>
+      <th>Example</th>
+    </tr>
+    <tr>
+      <td><code>&lt;header&gt;</code></td>
+      <td>Top section (title, logo, nav bar).</td>
+      <td>
+<pre><code>&lt;header&gt;
+  &lt;h1&gt;My Website&lt;/h1&gt;
+  &lt;nav&gt;&lt;a href="index.html"&gt;Home&lt;/a&gt;&lt;/nav&gt;
+&lt;/header&gt;
+</code></pre>
+      </td>
+    </tr>
+    <tr>
+      <td><code>&lt;main&gt;</code></td>
+      <td>Main content (only once per page).</td>
+      <td>
+<pre><code>&lt;main&gt;
+  &lt;h2&gt;Welcome&lt;/h2&gt;
+  &lt;p&gt;This is the main content.&lt;/p&gt;
+&lt;/main&gt;
+</code></pre>
+      </td>
+    </tr>
+    <tr>
+      <td><code>&lt;footer&gt;</code></td>
+      <td>Bottom section (copyright, links).</td>
+      <td>
+<pre><code>&lt;footer&gt;
+  &lt;p&gt;© 2025 My Website&lt;/p&gt;
+&lt;/footer&gt;
+</code></pre>
+      </td>
+    </tr>
+  </table>
+  <hr>
+
+  <!-- Footer -->
+  <footer>
+    <center>
+      <p><em>Part of the DEFENSE course | Coder Army Hackathon</em></p>
+    </center>
+  </footer>
+
+</body>
+</html>

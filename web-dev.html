@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introduction to Web Development</title>
+</head>
+<body>
+    <center>
+        <h1>Lecture 1: Introduction to Web Development</h1>
+    </center>
+    <center>
+    <h2>🧭 Navigate Other Notes 👇</h2>
+    <nav>
+        <a href="index.html">🏠 Home</a> |
+        <a href="list-tags.html">📋 Lists</a> |
+        <a href="nested-list.html">Nested Lists and Tables</a> |
+        <a href="file-path.html">File Path System</a> |
+        <a href="htmlMedia.html">🎥 Media & Forms</a> 
+
+    </nav>
+  </center>
+        <hr>
+
+        <h2>📺 For Detailed Lecture visit here:</h2>
+
+       
+        <!-- Embedded Video -->
+        <center>
+        <iframe 
+            width="560" 
+            height="315"
+            src="https://www.youtube.com/embed/1pcikNlDB-4"
+            frameborder="0" 
+            allowfullscreen>
+        </iframe>
+    </center>
+
+
+    <hr>
+    <div>
+    <h2>🌐 How Does the Internet Work</h2>
+
+    <details>
+        <summary><strong>🧩 Principle 1: The Need to Share Information</strong></summary>
+        <ul>
+        <li>Transfer data between distant computers (A → B)</li>
+        <li>Primitive method: USB or physical transfer</li>
+        <li>Scalable method: Use cables (Ethernet, fiber optics)</li>
+        <li>Binary communication: High voltage = 1, Low voltage = 0</li>
+        <li>Result: A basic direct-link network</li>
+        </ul>
+    </details>
+
+    <details>
+        <summary><strong>🧠 Principle 2: The Problem of Scale</strong></summary>
+        <ul>
+        <li>Direct links between every computer don't scale</li>
+        <li>100 computers = ~5,000 cables</li>
+        <li>Solution: Use a central Switch</li>
+        <li>Each computer connects to the switch</li>
+        <li>Result: Efficient Local Area Network (LAN)</li>
+        </ul>
+    </details>
+
+    <details>
+        <summary><strong>🔗 Principle 3: Connecting Networks</strong></summary>
+        <ul>
+        <li>Multiple LANs exist in different locations</li>
+        <li>Direct interconnection is impractical</li>
+        <li>Solution: Use Routers to connect networks</li>
+        <li>Routers pass messages between networks</li>
+        <li>Result: The Internet = a network of networks</li>
+        </ul>
+    </details>
+
+    <details>
+        <summary><strong>📬 Principle 4: Addressing</strong></summary>
+        <ul>
+        <li>Need for unique identifiers for every device</li>
+        <li>Solution: IP Address (e.g., 142.250.184.142)</li>
+        <li>Routers use IPs to forward messages</li>
+        <li>Each router knows only the next best “hop”</li>
+        <li>Result: Global communication via unique addresses</li>
+        </ul>
+    </details>
+
+    <details>
+        <summary><strong>📦 Principle 5: Reliability & Fairness</strong></summary>
+        <ul>
+        <li>Large files monopolize bandwidth and risk corruption</li>
+        <li>Solution: Break data into small, numbered Packets</li>
+        <li>Each packet contains:</li>
+        <ul>
+            <li>Payload (data)</li>
+            <li>Destination IP</li>
+            <li>Sender IP</li>
+            <li>Sequence number</li>
+        </ul>
+        <li>Packets travel independently and are reassembled</li>
+        <li>Protocol used: TCP/IP ensures reliable delivery</li>
+        </ul>
+    </details>
+ 
+    <details>
+        <summary><strong>👇Summary from First Principles👇</strong></summary>
+        <ol>
+            <li><strong>Problem: </strong>Share data between two computers. <strong>Solution: </strong>A direct physical link.</li>
+            <li><strong>Problem: </strong>Connect many computers efficiently. <strong>Solution: </strong>A local network with a central switch.</li>
+            <li><strong>Problem: </strong>Connect many networks efficiently. <strong>Solution: </strong>An interwind connected by the routers.</li>
+            <li><strong>Problem: </strong>Find a specific computer in this massice web. <strong>Solution: </strong>A universal IP Address for every device.</li>
+            <li><strong>Problem: </strong>Send data reliably and fairly without errors. <strong>Solution: </strong>A set of rules (TCP/IP) to break data into small, addressed packets that can be reassembled.</li>
+        </ol>
+    </details>
+    </div>
+    <hr>
+
+    
+    <h2><strong>IP Address</strong></h2>
+    
+    <details>
+        <summary><strong>IP Address</strong></summary>
+        <p>An IP address is a unique identifier assigned to each device connected to a network. It allows devices to communicate with each other and is essential for routing data across the internet.</p>
+        <br>
+        <p><strong>Structure: </strong></p>
+        <ul>
+            <li>IPv4: 32-bit address (e.g., 192.168.1.1)</li>
+            <li>IPv6: 128-bit address (e.g., 2001:0db8:85a3:0000:0000:8a2e:0370:7334)</li>
+        </ul>
+        <p><strong>The Big Problem (The Why): </strong>A 32-bit number means there's a hard limit on the total number of possible addresses: 2^32, which is about 4.3 billion.</p>
+
+        <strong>Why we have <strong>Public and Private </strong>IP's?</strong>
+        <p>When the internet was designed, 4.3 billion seemed like an infinite number. But with the explosion of laptops, phones, servers, smart watches, and even smart refrigerators, we quickly realized we would run out. This scarcity is the single most important reason we have public and private IPs.</p>
+
+        Want to know what your IP is?
+        <a href="https://www.whatismyip.com/" target="_blank">Visit here</a>
+        <br><br>
+
+    </details>
+
+    <details>
+        <summary><strong>Public IP Address</strong></summary>
+        <p>A Public IP address is your <strong>Global, Unique address on the Internet</strong></p>
+        <ul>
+            <li><strong>Analogy: </strong> The company's main, public  phone number</li>
+            <li><strong>Uniqueness: </strong>It must be globally unique. No two devices on the internet can have the same public IP address at the same time.</li>
+            <li><strong>Purpose: </strong>To be reachable from anywhere in the world. This is the address that web servers, email servers, and any other public service use.</li>
+            <li><strong>Assignment: </strong>It is assigned to you by your Internet Service Provider (ISP) (Comcast, AT&T, etc.). You don't control it; you lease it from them.</li>
+            <li><strong>Who has one?</strong> Your home router has one. The server hosting google.com has one. The server hosting Netflix has one.</li>
+        </ul>
+        <strong>Want to know what your IP is? </strong>
+        <a href="https://www.whatismyip.com/" target="_blank">Visit here</a>
+
+        <br><br>
+    </details>
+    
+    
+    <details>
+    
+        <summary><strong>Private IP Address</strong></summary>
+        <p>A Private IP address is your <strong>Local, Unique address within a private
+        network</strong></p>
+        <ul>
+            <li><strong>Analogy: </strong>Individual extensions within the company</li>
+            <li><strong>Uniqueness: </strong>It only needs to be unique within your local network. Different networks can use the same private IP ranges without conflict.</li>
+            <li><strong>Purpose: </strong>To identify devices within a local network (like your home or office). This is used for internal communication between devices.</li>
+            <li><strong>Assignment: </strong>Your router typically assigns private IP addresses to devices on your network using DHCP (Dynamic Host Configuration Protocol).</li>
+            <li><strong>Who has one?</strong> Your laptop, smartphone, smart TV, and any other device connected to your home Wi-Fi all have private IP addresses.</li>
+        </ul>
+            <strong>Want to know what your IP is? </strong>
+            <a href="https://www.whatismyip.com/" target="_blank">Visit here</a>
+            <br><br>
+
+    </details>
+
+    <details>
+        <summary><strong>IPv6</strong></summary>
+        <p>IPv6 (Internet Protocol version 6) is the next generation of the Internet Protocol. Its primary purpose was to solve the address exhaustion problem of IPv4.</p>
+
+        <p>The fundamental difference is the size of the address:</p>
+
+        <ul>
+            <li><strong>IPv4: </strong>Uses a 32-bit address, giving us ~4.3 billion unique addresses.</li>
+            <li><strong>IPv6</strong>Uses a 128-bit address.</li>
+        </ul>
+        <p>The difference between 32-bit and 128-bit is not 4x. It's an exponential leap that is difficult to comprehend.</p>
+        <p>The number of possible IPv6 addresses is 2^128, which is roughly:</p>
+        <p>340,000,000,000,000,000,000,000,000,000,000,000,000 (340 undecillion)</p>
+    </details>
+
+    <hr>
+
+</body>
+</html>

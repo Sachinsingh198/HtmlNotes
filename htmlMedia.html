@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML Media and Forms</title>
+</head>
+<body bgcolor="#f9f9f9" text="#222" link="blue" vlink="purple">
+
+  <!-- Title -->
+  <center>
+    <h1>Lecture 5: HTML Media and Forms</h1>
+  </center>
+  <hr color="gray" size="2">
+
+  <!-- Navigation -->
+  <center>
+    <h2>🧭 Navigate Other Notes 👇</h2>
+    <nav>
+      <a href="index.html">🏠 Home</a> |
+      <a href="web-dev.html">🌍 Web Development Intro</a> |
+      <a href="list-tags.html">📋 Lists</a> |
+      <a href="nested-list.html">📊 Nested Lists & Tables</a> |
+      <a href="file-path.html">📂 File Path System</a>
+    </nav>
+  </center>
+  <hr color="gray" size="2">
+
+  <!-- Reference Video -->
+  <h2>📺 Reference Lecture</h2>
+  <center>
+    <iframe 
+      width="560" 
+      height="315" 
+      src="https://www.youtube.com/embed/a4j9R_DvZ8M?list=PLQEaRBV9gAFvuqteq8ue-jANYIBD2H9BF&index=4" 
+      title="YouTube video player" 
+      frameborder="0" 
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+      allowfullscreen>
+  </iframe>
+  </center>
+  <hr color="gray" size="2">
+
+  <!-- Media Section -->
+  <center><h2>🎥 HTML Media</h2></center>
+  <p>
+    HTML allows us to add and control different types of media like 
+    <b>images</b>, <b>audio</b>, <b>video</b>, and <b>embedded content</b> 
+    to make web pages more interactive and engaging.
+  </p>
+
+  <table border="1" cellpadding="8" cellspacing="0" width="100%">
+    <tr bgcolor="#ddd" align="center">
+      <th>Media Type</th>
+      <th>Tag</th>
+      <th>Attributes</th>
+      <th>Example</th>
+    </tr>
+    <tr align="center">
+      <td>🖼️ Image</td>
+      <td><code>&lt;img&gt;</code></td>
+      <td>src, alt, width, height</td>
+      <td><img src="https://th.bing.com/th/id/OIP.mkXP27PEUx5oLUYswqVbfAHaHa?w=178&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="Sample"></td>
+    </tr>
+    <tr align="center">
+      <td>🎵 Audio</td>
+      <td><code>&lt;audio&gt;</code></td>
+      <td>controls, autoplay, loop</td>
+      <td>
+        <audio controls>
+          <source src="sample.mp3" type="audio/mpeg">
+        </audio>
+      </td>
+    </tr>
+    <tr align="center">
+      <td>🎬 Video</td>
+      <td><code>&lt;video&gt;</code></td>
+      <td>controls, autoplay, width, height</td>
+      <td>
+        <video width="160" height="90" controls>
+          <source src="sample.mp4" type="video/mp4">
+        </video>
+      </td>
+    </tr>
+    <tr align="center">
+      <td>🌐 Embed (YouTube)</td>
+      <td><code>&lt;iframe&gt;</code></td>
+      <td>src, width, height, frameborder</td>
+      <td>
+        <iframe width="160" height="90" src="https://www.youtube.com/embed/k78lNSAB8VY" frameborder="0"></iframe>
+      </td>
+    </tr>
+  </table>
+
+  <hr color="gray" size="2">
+
+  <!-- Forms Section -->
+  <center><h2>📝 HTML Forms</h2></center>
+  <p>
+    Forms in HTML are used to <b>collect user input</b>.  
+    They include elements like <b>text fields</b>, <b>passwords</b>, 
+    <b>radio buttons</b>, <b>checkboxes</b>, <b>dropdowns</b>, and <b>submit buttons</b>.
+  </p>
+
+  <table border="1" cellpadding="8" cellspacing="0" width="100%">
+    <tr bgcolor="#ddd" align="center">
+      <th>Form Element</th>
+      <th>Tag</th>
+      <th>Attributes</th>
+      <th>Example</th>
+    </tr>
+    <tr align="center">
+      <td>✏️ Text Input</td>
+      <td>&lt;input type="text"&gt;</td>
+      <td>name, placeholder, value</td>
+      <td><input type="text" placeholder="Enter Name"></td>
+    </tr>
+    <tr align="center">
+      <td>🔒 Password Input</td>
+      <td>&lt;input type="password"&gt;</td>
+      <td>name, maxlength</td>
+      <td><input type="password"></td>
+    </tr>
+    <tr align="center">
+      <td>⚪ Radio Button</td>
+      <td>&lt;input type="radio"&gt;</td>
+      <td>name, value, checked</td>
+      <td>
+        <input type="radio" name="gender"> Male 
+        <input type="radio" name="gender"> Female
+      </td>
+    </tr>
+    <tr align="center">
+      <td>☑️ Checkbox</td>
+      <td>&lt;input type="checkbox"&gt;</td>
+      <td>name, value, checked</td>
+      <td>
+        <input type="checkbox"> HTML 
+        <input type="checkbox"> CSS
+      </td>
+    </tr>
+    <tr align="center">
+      <td>📂 Dropdown</td>
+      <td>&lt;select&gt;</td>
+      <td>name, multiple</td>
+      <td>
+        <select>
+          <option>Option 1</option>
+          <option>Option 2</option>
+        </select>
+      </td>
+    </tr>
+    <tr align="center">
+      <td>📝 Textarea</td>
+      <td>&lt;textarea&gt;</td>
+      <td>rows, cols, placeholder</td>
+      <td><textarea rows="2" cols="20"></textarea></td>
+    </tr>
+    <tr align="center">
+      <td>🚀 Submit Button</td>
+      <td>&lt;input type="submit"&gt;</td>
+      <td>value</td>
+      <td><input type="submit" value="Submit"></td>
+    </tr>
+  </table>
+
+  <hr color="gray" size="2">
+
+  <!-- Example Form -->
+  <center><h2>📌 Example Form</h2></center>
+  <form>
+    Name: <input type="text" placeholder="Enter Name"><br><br>
+    Email: <input type="email" placeholder="Enter Email"><br><br>
+    Gender: 
+    <input type="radio" name="gender"> Male 
+    <input type="radio" name="gender"> Female <br><br>
+    Interests: 
+    <input type="checkbox"> Coding 
+    <input type="checkbox"> Music <br><br>
+    Comments:<br>
+    <textarea rows="4" cols="40"></textarea><br><br>
+    <input type="submit" value="Submit">
+  </form>
+
+  <hr color="gray" size="2">
+  <footer>
+    <center><p><em>Part of the DEFENSE course | Coder Army Hackathon</em></p></center>
+  </footer>
+
+</body>
+</html>
